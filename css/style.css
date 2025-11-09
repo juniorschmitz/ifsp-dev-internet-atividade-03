@@ -1,0 +1,47 @@
+:root {
+    --afro-primary: #8C3B3B;
+    --afro-secondary: #E0A96D;
+    --afro-light: #F5EBD6;
+}
+
+.bg-afro-primary {
+    background-color: var(--afro-primary) !important;
+}
+
+.bg-afro-secondary {
+    background-color: var(--afro-secondary) !important;
+}
+
+.bg-afro-light {
+    background-color: var(--afro-light) !important;
+}
+
+.text-afro-primary {
+    color: var(--afro-primary) !important;
+}
+
+.text-afro-secondary {
+    color: var(--afro-secondary) !important;
+}
+
+.btn-afro-primary {
+    background-color: var(--afro-primary);
+    color: #fff;
+    border: none;
+}
+
+.btn-afro-primary:hover,
+.btn-afro-primary:focus {
+    background-color: #6f2c2c;
+    color: #fff;
+}
+
+.carousel-item img {
+    max-height: 600px;
+    width: 100%;
+    object-fit: cover;
+}
+
+footer {
+    font-size: 0.9rem;
+}
